@@ -1,16 +1,238 @@
 ---
-
+// src/pages/index.astro
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Devos Arno - Portfolio</title>
+  </head>
+  <body>
+    
+    <main>
+      <div class="card">
+        <div class="deco-cercle"></div>
+
+        <div class="info-col">
+          <h1>Devos Arno</h1>
+          <p class="baseline">Etudiant à la HEPH en E-business | En quête d’opportunités dans le digital et l’e-commerce</p>
+          
+          <div class="separator"></div>
+
+          <p class="description">
+            Je conçois des expériences visuelles alliant design digital et UX.
+          </p>
+
+          <div class="contacts">
+            <a href="mailto:arnodevos@condorcet.be">✉️ arnodevos@condorcet.be</a>
+            <a href="tel:+32478499070">📞 +32 478 49 90 70</a>
+          </div>
+        </div>
+
+        <div class="photo-col">
+          <img src="/id.png" alt="Portrait de Devos Arno" />
+        </div>
+
+        <div class="deco-losange"></div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <p>© 2025 Devos Arno. Tous droits réservés. <a href="/mentions-legales">Mentions légales</a></p>
+      </div>
+    </footer>
+
+  </body>
 </html>
+
+<style>
+  /* --- STYLE GLOBAL --- */
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F9FA; /* Fond page gris clair */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  /* --- CARTE ROUGE --- */
+  .card {
+    background-color: #D90429;
+    color: white;
+    width: 100%;
+
+    border-radius: 20px;
+    padding: 60px;
+    position: relative;
+    display: flex;
+    align-items: flex-start; /* Important: aligne le contenu en haut pour qu'on puisse le descendre manuellement */
+    justify-content: space-between;
+    gap: 40px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    overflow: hidden;
+  }
+
+  /* --- TEXTE --- */
+  .info-col {
+    flex: 1;
+    z-index: 2;
+    padding-right: 20px;
+    /* C'EST ICI QU'ON DESCEND LE TEXTE */
+    padding-top: 40px; 
+  }
+
+  h1 {
+	padding-top: 60px;
+    font-size: 6rem;
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  .baseline {
+    font-size: 2rem;
+    font-weight: 400;
+    opacity: 0.9;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+  }
+
+  /* --- LA LIGNE BLANCHE DANS LA CARTE --- */
+  .separator {
+    width: 50px;       
+    height: 4px;       
+    background-color: white;
+    border-radius: 2px; 
+    margin-bottom: 30px; /* Espace sous la ligne */
+  }
+
+  .description {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    opacity: 0.9;
+    max-width: 90%; 
+  }
+
+  .contacts {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .contacts a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+  }
+  
+  .contacts a:hover {
+    text-decoration: underline;
+  }
+
+  /* --- PHOTO --- */
+  .photo-col {
+    z-index: 2;
+    flex-shrink: 0;
+    /* On aligne la photo un peu mieux verticalement si besoin */
+    margin-top: 10px; 
+  }
+
+  .photo-col img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid #3A86FF;
+    background-color: #eee;
+    display: block;
+  }
+
+  /* --- DÉCOS --- */
+  .deco-cercle {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    width: 100px;
+    height: 100px;
+    background-color: #3A86FF;
+    border-radius: 50%;
+    z-index: 1;
+  }
+
+  .deco-losange {
+    position: absolute;
+    bottom: -20px;
+    right: 80px;
+    width: 140px;
+    height: 140px;
+    background-color: #3A86FF;
+    transform: rotate(45deg);
+    z-index: 1;
+  }
+
+  /* --- FOOTER AVEC LIGNE GRISE --- */
+  footer {
+    width: 100%;
+    background-color: #fff; /* Fond blanc pour le footer comme John Doe */
+    border-top: 2px solid #E5E7EB; /* LA LIGNE GRISE DE SÉPARATION */
+    padding: 0px 0;
+    text-align: center;
+    color: #666;
+    font-size: 0.85rem;
+    margin-top: auto; /* Pousse le footer tout en bas */
+  }
+  
+  footer a {
+    color: #666;
+    text-decoration: underline;
+  }
+
+  /* --- MOBILE --- */
+  @media (max-width: 850px) {
+    .card {
+      flex-direction: column-reverse;
+      padding: 40px 30px;
+      text-align: center;
+      gap: 30px;
+      align-items: center; /* Recentrer sur mobile */
+    }
+    
+    .info-col {
+        padding-right: 0; 
+        padding-top: 0; /* On enlève le décalage sur mobile */
+    }
+
+    .separator {
+        margin: 20px auto; 
+    }
+
+    .description {
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 100%;
+    }
+    
+    .contacts {
+      justify-content: center;
+    }
+    
+    .deco-losange {
+        right: -30px;
+    }
+  }
+</style>

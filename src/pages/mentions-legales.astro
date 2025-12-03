@@ -1,0 +1,129 @@
+---
+// src/pages/mentions-legales.astro
+---
+
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Mentions Légales - Devos Arno</title>
+  </head>
+  <body>
+    
+    <main>
+      <div class="content-wrapper">
+        <a href="/" class="back-link">← Retour à l'accueil</a>
+
+        <h1>Mentions légales</h1>
+
+        <section>
+          <h2>Informations légales</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+          </p>
+        </section>
+
+        <section>
+          <h2>Propriété intellectuelle</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+          </p>
+        </section>
+
+        <section>
+          <h2>Protection des données</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+        </section>
+
+        <section>
+          <h2>Tribunaux compétents</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <p>© 2025 Devos Arno. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+  </body>
+</html>
+
+<style>
+  /* --- STYLE GLOBAL --- */
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F9FA;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #1a1a1a;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+  }
+
+  .content-wrapper {
+    width: 100%;
+    max-width: 800px; /* Largeur de lecture confortable */
+  }
+
+  /* --- LIEN RETOUR --- */
+  .back-link {
+    display: inline-block;
+    color: #666;
+    text-decoration: underline;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+  }
+  .back-link:hover {
+    color: #000;
+  }
+
+  /* --- TITRES --- */
+  h1 {
+    font-size: 6rem;
+    color: #3A86FF; /* Le bleu de la charte */
+    margin-bottom: 40px;
+    font-weight: 700;
+  }
+
+  h2 {
+    font-size: 2rem;
+    color: #1a1a1a;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-weight: 400; /* Plus fin comme sur la maquette */
+  }
+
+  /* --- TEXTE --- */
+  p {
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 20px;
+  }
+
+  /* --- FOOTER (Identique Index) --- */
+  footer {
+    width: 100%;
+    background-color: #fff;
+    border-top: 1px solid #E5E7EB;
+    padding: 0px 0;
+    text-align: center;
+    color: #666;
+    font-size: 0.85rem;
+    margin-top: auto;
+  }
+</style>
